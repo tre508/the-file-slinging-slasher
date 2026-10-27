@@ -1,0 +1,9 @@
+[package]
+name = "file-slinging-slasher"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+gtk = { version = "0.7", package = "gtk4", features = ["v4_10"] }
+glib = "0.18"
+regex = "1.10"

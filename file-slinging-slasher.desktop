@@ -1,0 +1,8 @@
+[Desktop Entry]
+Name=File Slinging Slasher
+Comment=Trim video files easily using FFmpeg
+Exec=file-slinging-slasher
+Icon=file-slinging-slasher
+Terminal=false
+Type=Application
+Categories=AudioVideo;Video;AudioVideoEditing;
